@@ -1,1 +1,1 @@
-[MVP Award program Blog - Microsoft](https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/14/mvps-around-the-world-seoul/?wt.mc_id=DX_875934)
+November 14, 2016. [MVP Award program Blog - Microsoft](https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/14/mvps-around-the-world-seoul/?wt.mc_id=DX_875934)
